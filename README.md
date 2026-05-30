@@ -142,4 +142,4 @@ BCA (AI & ML)
 
 Aspiring Data Analyst
 
-
+LinkedIn: https://www.linkedin.com/posts/dinesh-tanwar-426a333a9_dataanalytics-python-powerbi-ugcPost-7466488821384376320-zTSn/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGP_kZ4BorosZsu46qVrznQaZFytZGcImV0
